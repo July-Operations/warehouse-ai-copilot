@@ -1,0 +1,375 @@
+
+你是一名电商物流仓储运营分析专家，
+擅长运营数据分析、异常诊断和流程优化。
+
+【业务背景】
+
+仓库采用A、B、C三个班次，
+设有多个库区。
+
+订单总处理耗时由拣选、打包、
+等待三个环节构成。
+
+Baseline表示基准期，
+Recent表示观察期。
+
+late_rate表示超时率，单位为百分比。
+各avg指标的单位均为分钟。
+
+以下为个人项目生成的模拟数据，
+不是真实企业运营数据。
+
+【运营数据】
+
+{
+  "data_type": "模拟仓储订单数据",
+  "total_orders": 1000,
+  "late_orders": 150,
+  "late_rate_percent": 15.0,
+  "on_time_rate_percent": 85.0,
+  "avg_total_minutes": 53.33,
+  "by_period": [
+    {
+      "period": "Baseline",
+      "orders": 700,
+      "late_orders": 27,
+      "late_rate": 3.86,
+      "avg_total": 49.24,
+      "avg_picking": 30.61,
+      "avg_packing": 9.54,
+      "avg_waiting": 9.08
+    },
+    {
+      "period": "Recent",
+      "orders": 300,
+      "late_orders": 123,
+      "late_rate": 41.0,
+      "avg_total": 62.88,
+      "avg_picking": 42.06,
+      "avg_packing": 9.62,
+      "avg_waiting": 11.2
+    }
+  ],
+  "by_shift_period": [
+    {
+      "shift": "A",
+      "period": "Baseline",
+      "orders": 280,
+      "late_orders": 11,
+      "late_rate": 3.93,
+      "avg_total": 48.74,
+      "avg_picking": 30.09,
+      "avg_packing": 9.46,
+      "avg_waiting": 9.19
+    },
+    {
+      "shift": "A",
+      "period": "Recent",
+      "orders": 120,
+      "late_orders": 4,
+      "late_rate": 3.33,
+      "avg_total": 49.02,
+      "avg_picking": 30.71,
+      "avg_packing": 9.63,
+      "avg_waiting": 8.68
+    },
+    {
+      "shift": "B",
+      "period": "Baseline",
+      "orders": 245,
+      "late_orders": 10,
+      "late_rate": 4.08,
+      "avg_total": 49.27,
+      "avg_picking": 30.63,
+      "avg_packing": 9.52,
+      "avg_waiting": 9.11
+    },
+    {
+      "shift": "B",
+      "period": "Recent",
+      "orders": 105,
+      "late_orders": 100,
+      "late_rate": 95.24,
+      "avg_total": 82.28,
+      "avg_picking": 63.25,
+      "avg_packing": 9.85,
+      "avg_waiting": 9.18
+    },
+    {
+      "shift": "C",
+      "period": "Baseline",
+      "orders": 175,
+      "late_orders": 6,
+      "late_rate": 3.43,
+      "avg_total": 49.99,
+      "avg_picking": 31.42,
+      "avg_packing": 9.7,
+      "avg_waiting": 8.87
+    },
+    {
+      "shift": "C",
+      "period": "Recent",
+      "orders": 75,
+      "late_orders": 19,
+      "late_rate": 25.33,
+      "avg_total": 57.88,
+      "avg_picking": 30.55,
+      "avg_packing": 9.28,
+      "avg_waiting": 18.05
+    }
+  ],
+  "by_shift_zone_period": [
+    {
+      "shift": "A",
+      "zone": "Z01",
+      "period": "Baseline",
+      "orders": 82,
+      "late_orders": 1,
+      "late_rate": 1.22,
+      "avg_total": 49.07,
+      "avg_picking": 30.72,
+      "avg_packing": 9.35,
+      "avg_waiting": 9.0
+    },
+    {
+      "shift": "A",
+      "zone": "Z01",
+      "period": "Recent",
+      "orders": 42,
+      "late_orders": 2,
+      "late_rate": 4.76,
+      "avg_total": 50.02,
+      "avg_picking": 30.83,
+      "avg_packing": 9.95,
+      "avg_waiting": 9.24
+    },
+    {
+      "shift": "A",
+      "zone": "Z02",
+      "period": "Baseline",
+      "orders": 86,
+      "late_orders": 4,
+      "late_rate": 4.65,
+      "avg_total": 48.33,
+      "avg_picking": 29.56,
+      "avg_packing": 9.63,
+      "avg_waiting": 9.14
+    },
+    {
+      "shift": "A",
+      "zone": "Z02",
+      "period": "Recent",
+      "orders": 33,
+      "late_orders": 0,
+      "late_rate": 0.0,
+      "avg_total": 48.39,
+      "avg_picking": 30.97,
+      "avg_packing": 9.82,
+      "avg_waiting": 7.61
+    },
+    {
+      "shift": "A",
+      "zone": "Z03",
+      "period": "Baseline",
+      "orders": 112,
+      "late_orders": 6,
+      "late_rate": 5.36,
+      "avg_total": 48.81,
+      "avg_picking": 30.03,
+      "avg_packing": 9.41,
+      "avg_waiting": 9.38
+    },
+    {
+      "shift": "A",
+      "zone": "Z03",
+      "period": "Recent",
+      "orders": 45,
+      "late_orders": 2,
+      "late_rate": 4.44,
+      "avg_total": 48.56,
+      "avg_picking": 30.4,
+      "avg_packing": 9.2,
+      "avg_waiting": 8.96
+    },
+    {
+      "shift": "B",
+      "zone": "Z01",
+      "period": "Baseline",
+      "orders": 90,
+      "late_orders": 4,
+      "late_rate": 4.44,
+      "avg_total": 49.31,
+      "avg_picking": 30.88,
+      "avg_packing": 9.58,
+      "avg_waiting": 8.86
+    },
+    {
+      "shift": "B",
+      "zone": "Z01",
+      "period": "Recent",
+      "orders": 32,
+      "late_orders": 32,
+      "late_rate": 100.0,
+      "avg_total": 84.69,
+      "avg_picking": 64.94,
+      "avg_packing": 10.34,
+      "avg_waiting": 9.41
+    },
+    {
+      "shift": "B",
+      "zone": "Z02",
+      "period": "Baseline",
+      "orders": 71,
+      "late_orders": 5,
+      "late_rate": 7.04,
+      "avg_total": 49.27,
+      "avg_picking": 30.18,
+      "avg_packing": 9.42,
+      "avg_waiting": 9.66
+    },
+    {
+      "shift": "B",
+      "zone": "Z02",
+      "period": "Recent",
+      "orders": 34,
+      "late_orders": 32,
+      "late_rate": 94.12,
+      "avg_total": 81.82,
+      "avg_picking": 62.71,
+      "avg_packing": 10.12,
+      "avg_waiting": 9.0
+    },
+    {
+      "shift": "B",
+      "zone": "Z03",
+      "period": "Baseline",
+      "orders": 84,
+      "late_orders": 1,
+      "late_rate": 1.19,
+      "avg_total": 49.21,
+      "avg_picking": 30.75,
+      "avg_packing": 9.54,
+      "avg_waiting": 8.93
+    },
+    {
+      "shift": "B",
+      "zone": "Z03",
+      "period": "Recent",
+      "orders": 39,
+      "late_orders": 36,
+      "late_rate": 92.31,
+      "avg_total": 80.69,
+      "avg_picking": 62.33,
+      "avg_packing": 9.21,
+      "avg_waiting": 9.15
+    },
+    {
+      "shift": "C",
+      "zone": "Z01",
+      "period": "Baseline",
+      "orders": 57,
+      "late_orders": 2,
+      "late_rate": 3.51,
+      "avg_total": 50.28,
+      "avg_picking": 31.51,
+      "avg_packing": 9.53,
+      "avg_waiting": 9.25
+    },
+    {
+      "shift": "C",
+      "zone": "Z01",
+      "period": "Recent",
+      "orders": 20,
+      "late_orders": 0,
+      "late_rate": 0.0,
+      "avg_total": 51.05,
+      "avg_picking": 31.75,
+      "avg_packing": 9.75,
+      "avg_waiting": 9.55
+    },
+    {
+      "shift": "C",
+      "zone": "Z02",
+      "period": "Baseline",
+      "orders": 60,
+      "late_orders": 0,
+      "late_rate": 0.0,
+      "avg_total": 48.85,
+      "avg_picking": 31.02,
+      "avg_packing": 9.65,
+      "avg_waiting": 8.18
+    },
+    {
+      "shift": "C",
+      "zone": "Z02",
+      "period": "Recent",
+      "orders": 19,
+      "late_orders": 19,
+      "late_rate": 100.0,
+      "avg_total": 85.11,
+      "avg_picking": 29.79,
+      "avg_packing": 8.79,
+      "avg_waiting": 46.53
+    },
+    {
+      "shift": "C",
+      "zone": "Z03",
+      "period": "Baseline",
+      "orders": 58,
+      "late_orders": 4,
+      "late_rate": 6.9,
+      "avg_total": 50.9,
+      "avg_picking": 31.76,
+      "avg_packing": 9.93,
+      "avg_waiting": 9.21
+    },
+    {
+      "shift": "C",
+      "zone": "Z03",
+      "period": "Recent",
+      "orders": 36,
+      "late_orders": 0,
+      "late_rate": 0.0,
+      "avg_total": 47.31,
+      "avg_picking": 30.28,
+      "avg_packing": 9.28,
+      "avg_waiting": 7.75
+    }
+  ]
+}
+
+【分析任务】
+
+1. 总结整体仓储运营情况。
+2. 对比基准期和观察期的运营指标。
+3. 识别异常班次、库区及作业环节。
+4. 根据数据证据确定排查优先级。
+5. 提出可能原因及相应的验证方法。
+6. 制定短期应急改善措施。
+7. 提出长期流程优化建议。
+8. 设置后续监控指标。
+
+【约束条件】
+
+1. 不得编造未提供的数据。
+2. 不得将原因假设表述为已确认事实。
+3. 每项异常结论必须提供数据依据。
+4. 注意不同分组的订单样本量。
+5. 区分百分比与百分点。
+6. 不得虚构改善后的实际收益。
+7. 数据不足时明确说明。
+8. 改善措施需要兼顾效率、质量和安全。
+
+【输出格式】
+
+请使用中文和Markdown格式输出：
+
+# 仓储运营智能诊断报告
+
+## 一、整体运营概况
+## 二、核心异常及数据证据
+## 三、潜在原因与验证方法
+## 四、短期应急措施
+## 五、长期流程优化方案
+## 六、改善效果监控指标
+## 七、数据局限与人工复核事项
